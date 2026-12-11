@@ -60,6 +60,8 @@ export class GiftCardPage {
     this.senderEmailInput = page.locator('div[class="form-group"]:nth-of-type(2) > input[required]');
     this.recipientNameInput = page.locator('div[class="form-group"]:nth-of-type(4) > input[required]');
     this.recipientEmailInput = page.locator('div[class="row justify-content-center"]:nth-of-type(4) input[class*="form-control"]');
+    this.recipientEmailInput1 = page.locator('div[class="row justify-content-centere"]:nth-of-type(3) input[class*="form-controlt"]');
+
     
     // Buttons
     this.continueToPaymentButton = page.locator('span[class="sentence-case"]');
